@@ -27,10 +27,39 @@ Final-year research project, BA Computer Science, Linguistics and Spanish, Trini
 
 | Folder | Contents |
 | --- | --- |
-| `scripts/` | Python scripts for extracting formants and producing the charts |
-| `results/` | Average formant values per vowel and consonant substitution counts (CSV) |
+| `scripts/` | Python scripts for the acoustic measurements (see below) |
+| `results/` | Summary tables from the report (CSV): average formants for vowels and diphthongs, consonant substitution counts, pitch accent counts |
 | `figures/` | Vowel space charts for each speaker |
 | `report/` | Full project report (PDF) |
+
+### Scripts
+
+| Script | What it does |
+| --- | --- |
+| `extract_monophthongs.py` | Measures F1 and F2 at the midpoint of every single vowel |
+| `extract_diphthongs.py` | Measures F1 and F2 at 20%, 50% and 80% of every diphthong, plus mean values per diphthong |
+| `speech_pause_ratio.py` | Calculates speaking time, pause time and speech-to-pause ratio for each sentence |
+
+Each script runs on one speaker at a time and saves a CSV to `results/`:
+
+```bash
+pip install -r requirements.txt
+python scripts/extract_monophthongs.py --speaker EBVS --data-dir path/to/EBVS
+python scripts/extract_diphthongs.py   --speaker EBVS --data-dir path/to/EBVS
+python scripts/speech_pause_ratio.py   --speaker EBVS --data-dir path/to/EBVS
+```
+
+## Figures
+
+Charts from the project report, one set per speaker:
+
+| | EBVS | ERMS |
+| --- | --- | --- |
+| Every vowel token (vowel space) | [vowel_space_EBVS.png](figures/vowel_space_EBVS.png) | [vowel_space_ERMS.png](figures/vowel_space_ERMS.png) |
+| Average F1/F2 per vowel | [vowel_means_EBVS.png](figures/vowel_means_EBVS.png) | [vowel_means_ERMS.png](figures/vowel_means_ERMS.png) |
+| Average diphthong movement (20% → 50% → 80%) | [diphthongs_EBVS.png](figures/diphthongs_EBVS.png) | [diphthongs_ERMS.png](figures/diphthongs_ERMS.png) |
+
+In the vowel space charts, F2 runs right to left and F1 top to bottom, the standard layout that mirrors where vowels are made in the mouth.
 
 ## Tools
 
