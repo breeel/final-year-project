@@ -1,0 +1,16 @@
+type,label,EBVS,ERMS
+prenuclear,H*,41,30
+prenuclear,H*L,8,4
+prenuclear,!H*,5,2
+prenuclear,L*H,3,0
+prenuclear,!H*L,2,0
+nuclear,H*L %,21,31
+nuclear,!H*L %,13,8
+nuclear,H* %,11,7
+nuclear,!H* %,8,4
+nuclear,L*H %,4,2
+nuclear,H* H%,2,0
+nuclear,H*L H%,2,1
+nuclear,L*H H%,1,1
+nuclear,!H*L H%,1,0
+nuclear,L* %,0,2
