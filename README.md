@@ -4,8 +4,6 @@ Final-year research project, BA Computer Science, Linguistics and Spanish, Trini
 
 **Question:** Which recurring pronunciation patterns appear in the English speech of Spanish speakers, and how do they relate to differences between the English and Spanish sound systems?
 
-![Vowel space chart](figures/vowel_space_EBVS.png)
-
 ## What I did
 
 1. **Selected the data.** I chose 40 recorded sentences (20 per speaker) from two Spanish-speaking learners of English in the [L2-ARCTIC corpus](https://psi.engr.tamu.edu/l2-arctic-corpus/). The sentences cover a wide range of English vowels, consonant clusters and intonation patterns.
